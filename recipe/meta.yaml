@@ -1,6 +1,6 @@
 {% set name = "Nuitka" %}
-{% set version = "4.4.1" %}
-{% set sha256 = "217fe3dcf4c9a7a946286c48a3e539517674298af8d42975b47576b3adedbf17" %}
+{% set version = "4.4.2" %}
+{% set sha256 = "7abbdc0c97acafaa6ae6aa5c3342edb362b72247565c1c965c347a42cc222361" %}
 
 package:
   name: {{ name|lower }}
